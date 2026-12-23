@@ -1,0 +1,30 @@
+### EVOL Engine Wiki
+
+- **[Inicio](Home)**
+- [Portal Web (GitHub Pages)](https://leonidas10009.github.io/EVOL-Engine/)
+
+#### API y Scripting
+- [Fachada del Runtime (`evol.*`)](EVOL_Facade_API)
+- [Scripting C# → Lua (Estilo Unity 6)](Scripting_UnityAPI_Investigacion)
+- [Comparativa Unity y Hoja de Ruta](COMPARATIVA_UNITY_Y_HOJA_DE_RUTA)
+
+#### Gráficos e Iluminación
+- [Integración del Motor Gráfico PBR](Integracion_MotorGfx)
+- [Iluminación Diferida 2D](Lighting)
+- [Iluminación Avanzada y Sombras](AdvancedLighting)
+- [Posproceso HDR y AgX](PostProcessing)
+- [Sistema VFX y Partículas](VFX)
+
+#### Sistemas 2D y Física
+- [Física 2D (Box2D y Colliders)](Physics)
+- [Animación 2D por Estados](Animation2D)
+- [Sistemas de Plataformas](PlatformerSystems)
+- [Módulos 2D Reutilizables](Reusable2D)
+- [Perfiles de Vista 2D](ViewProfiles)
+- [Catálogo de Perfiles](ViewProfilesCatalog)
+
+#### IA, MCP y Rendimiento
+- [Servidor MCP Local](MCP)
+- [IA Local (ONNX Runtime)](ONNX)
+- [Benchmark 720p](benchmark)
+- [Benchmark 1080p](benchmark_1080p)
