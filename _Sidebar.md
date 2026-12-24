@@ -3,6 +3,10 @@
 - **[Inicio](Home)**
 - [Portal Web (GitHub Pages)](https://leonidas10009.github.io/EVOL-Engine/)
 
+#### EVOL Studio y UI
+- [EVOL Studio IDE (Guía Visual)](EVOL_Studio)
+- [Investigación UI y evol.Canvas](UI_Canvas_Investigacion)
+
 #### API y Scripting
 - [Fachada del Runtime (`evol.*`)](EVOL_Facade_API)
 - [EVOL Scripting API (C# → Lua)](Scripting_UnityAPI_Investigacion)

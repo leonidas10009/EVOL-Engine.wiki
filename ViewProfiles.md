@@ -186,15 +186,15 @@ Las 7 vistas del laboratorio, capturadas a 1280×720:
 
 | Vista | Archivo |
 | --- | --- |
-| Top | [`perfil_top.png`](capturas/perfil_top.png) |
-| Side-Scroller | [`perfil_side.png`](capturas/perfil_side.png) |
-| Top-Down | [`perfil_topdown.png`](capturas/perfil_topdown.png) |
-| Aérea | [`perfil_aerial.png`](capturas/perfil_aerial.png) |
-| Isométrica | [`perfil_isometric.png`](capturas/perfil_isometric.png) |
-| Dimétrica 45° | [`perfil_dimetric45.png`](capturas/perfil_dimetric45.png) |
-| Oblicua (caballera) | [`perfil_oblique.png`](capturas/perfil_oblique.png) |
+| Top | [`perfil_top.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_top.png) |
+| Side-Scroller | [`perfil_side.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_side.png) |
+| Top-Down | [`perfil_topdown.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_topdown.png) |
+| Aérea | [`perfil_aerial.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_aerial.png) |
+| Isométrica | [`perfil_isometric.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_isometric.png) |
+| Dimétrica 45° | [`perfil_dimetric45.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_dimetric45.png) |
+| Oblicua (caballera) | [`perfil_oblique.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfil_oblique.png) |
 
-Hoja de contacto con las 7: [`perfiles_contacto.png`](capturas/perfiles_contacto.png).
+Hoja de contacto con las 7: [`perfiles_contacto.png`](https://raw.githubusercontent.com/leonidas10009/EVOL-Engine/main/docs/capturas/perfiles_contacto.png).
 
 ## 13. Verificación
 
